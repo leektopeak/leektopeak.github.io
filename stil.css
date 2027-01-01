@@ -6,3 +6,9 @@ h1 { font-size: 28px; line-height: 1.2; }
 .klein { font-size: 16px; color: #5d5566; }
 a { color: #a82d14; }
 [hidden] { display: none !important; }
+.text { max-width: 640px; text-align: left; overflow-wrap: break-word; }
+.text h2 { margin: 32px 0 8px; font-size: 21px; line-height: 1.3; }
+.text ul, .text ol { padding-left: 22px; }
+.text li { margin: 8px 0; }
+.text .knopf { text-align: center; }
+mark { background: #ffe08a; }
