@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "app.leektopeak",
       "sha256_cert_fingerprints": [
-        "09:88:31:26:B0:3E:4D:6F:D6:C1:BE:88:35:27:BC:24:DC:D5:9D:54:AD:2A:05:86:55:E9:0E:23:D0:FE:6E:59"
+        "09:88:31:26:B0:3E:4D:6F:D6:C1:BE:88:35:27:BC:24:DC:D5:9D:54:AD:2A:05:86:55:E9:0E:23:D0:FE:6E:59",
+        "93:88:88:B6:3C:CD:A7:A6:68:51:25:6B:2A:51:FD:0B:47:CB:69:8C:CE:E5:CF:50:BE:46:BF:B0:18:F3:6A:31",
+        "EE:9D:AE:64:69:0F:7C:47:51:0F:A4:3F:54:21:FF:18:A9:8E:17:E6:F4:F3:18:A2:42:91:AB:05:2E:B9:D9:60"
       ]
     }
   }
