@@ -1,0 +1,8 @@
+body { margin: 0; background: #fff8ec; color: #2b2433; font: 18px/1.5 system-ui, sans-serif; }
+main { max-width: 420px; margin: 0 auto; padding: 48px 24px; text-align: center; }
+img { border-radius: 26px; }
+h1 { font-size: 28px; line-height: 1.2; }
+.knopf { display: block; margin: 24px 0; padding: 16px; border-radius: 16px; background: #c2371b; color: #fff; font-weight: 700; text-decoration: none; }
+.klein { font-size: 16px; color: #5d5566; }
+a { color: #a82d14; }
+[hidden] { display: none !important; }

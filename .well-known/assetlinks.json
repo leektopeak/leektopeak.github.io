@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.leektopeak",
+      "sha256_cert_fingerprints": [
+        "09:88:31:26:B0:3E:4D:6F:D6:C1:BE:88:35:27:BC:24:DC:D5:9D:54:AD:2A:05:86:55:E9:0E:23:D0:FE:6E:59"
+      ]
+    }
+  }
+]

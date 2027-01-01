@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Einladung zu Leek to Peak">
+<meta property="og:description" content="Tipp auf den Link und trainiert zusammen.">
+<meta property="og:image" content="https://leektopeak.github.io/symbol.png">
+<title>Einladung zu Leek to Peak</title>
+<link rel="icon" href="/symbol.png">
+<link rel="stylesheet" href="/stil.css">
+<main>
+  <img src="/symbol.png" alt="" width="120" height="120">
+  <h1>Trainiert zusammen in Leek to Peak</h1>
+  <div id="kaputt"><p>Dieser Link ist nicht vollständig. Bitte deinen Freund, ihn noch einmal zu schicken.</p></div>
+  <div id="oeffnen" hidden>
+    <p>Mit einem Tipp seid ihr in der App verbunden.</p>
+    <a class="knopf" id="app">In der App öffnen</a>
+  </div>
+  <div id="holen" hidden>
+    <p id="fehlt" hidden><strong>Die App ist auf diesem Handy noch nicht installiert.</strong></p>
+    <p class="klein">Noch keine App? <a href="https://play.google.com/store/apps/details?id=app.leektopeak">Im Play Store holen</a> und danach noch einmal auf den Link in der Nachricht tippen.</p>
+    <p class="klein">Leek to Peak ist noch im Test. Findet der Play Store die App nicht, bitte deinen Freund, dich als Tester eintragen zu lassen.</p>
+  </div>
+  <div id="iphone" hidden><p>Leek to Peak gibt es bisher nur für Android.</p></div>
+  <div id="rechner" hidden><p>Öffne diesen Link auf deinem Android-Handy.</p></div>
+</main>
+<script>
+  const frage = new URLSearchParams(location.search);
+  const c = frage.get('c');
+  const zeige = (id) => { document.getElementById(id).hidden = false; };
+  if (/^[0-9a-f]{32}$/.test(c ?? '')) {
+    document.getElementById('kaputt').hidden = true;
+    if (/android/i.test(navigator.userAgent)) {
+      // Ohne App führt der Knopf hierher zurück, dann mit dem Hinweis, dass sie fehlt.
+      const zurueck = encodeURIComponent(`${location.origin}/einladung/?c=${c}&app=0`);
+      document.getElementById('app').href = `intent://einladung?c=${c}#Intent;scheme=fitnessapp;package=app.leektopeak;S.browser_fallback_url=${zurueck};end`;
+      zeige('oeffnen');
+      zeige('holen');
+      if (frage.get('app') === '0') zeige('fehlt');
+    } else zeige(/iphone|ipad/i.test(navigator.userAgent) ? 'iphone' : 'rechner');
+  }
+</script>
+</html>
